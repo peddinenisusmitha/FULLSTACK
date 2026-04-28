@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "api": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.5",
+    "bootstrap": "^5.3.8",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemailer": "^8.0.7",
+    "react-router-dom": "^7.13.0"
+  }
+}
